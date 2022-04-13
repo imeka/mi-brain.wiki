@@ -2,17 +2,7 @@
 
 ## Installation
 
-Download MI-Brain for your OS from the [releases pages](https://github.com/imeka/mi-brain/releases) and install it.
-
-If you already have an older version of MI-Brain installed, first remove the older version:
-* Windows: Uninstall the application like any other Windows application using (Start - Settings - Apps & Features - ...)
-* Linux: Delete the folder containing the application
-* macOS: Drag the application into the trash bin
-
-If MI-Brain won't start and you were using an older version, try cleaning those folders:
-* Windows: Delete `C:\Users\USER\AppData\Local\Imeka` and/or start the application with `/BlueBerry.clean`
-* Linux: Delete `~/.local/share/Imeka` and/or start the application with `–BlueBerry.clean`
-* macOS: Delete `~/Library/Application Support/Imeka` and/or start the application with `–BlueBerry.clean` (the application is hidden in the app folder `MI-Brain.app/Contents/MacOS/MI-Brain`).
+Download MI-Brain for your OS from the [releases pages](https://github.com/imeka/mi-brain/releases) and install it. See the first 3 points of the FAQ page to learn how to install it on your specific OS.
 
 ## Usage
 
