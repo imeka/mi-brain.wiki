@@ -28,4 +28,7 @@ Download MI-Brain for your OS from the [releases pages](https://github.com/imeka
   * **Resize**: Hold Ctrl/Cmd + Right mouse button
   * **Rotate**: Hold Ctrl/Cmd + Middle mouse button
 
-We also provide an illustrated guide to some of MI-Brains main functions and a series of [videos](https://www.youtube.com/playlist?list=PLfVC14bBRTsVHzuWqfzrPp3MtYfPETDgu) to help you get acquainted with MI-Brain.
+We also provide:
+- some [test datasets](https://drive.google.com/drive/folders/1-FMRFEKCh28TOrh1Ui5qJJLvmq69hgn-?usp=sharing)
+- an [illustrated guide](https://drive.google.com/file/d/14PrG6nA7DL-q2eo7SCJgxjVexMQheF5N/view?usp=sharing) to some of MI-Brains main functions
+- a series of [videos](https://www.youtube.com/playlist?list=PLfVC14bBRTsVHzuWqfzrPp3MtYfPETDgu) to help you get acquainted with MI-Brain.
