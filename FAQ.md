@@ -1,6 +1,6 @@
 ## How to install?
 * Windows: Download vcredist_x64.exe and MI-Brain-*.exe (both are available from the releases pages). Double-click on the vcredist_x64.exe to install the Microsoft Visual C++ 2015 Redistributable and then double-click on MI-Brain-*.exe and follow the instructions
-* Linux: In a terminal, extract the .tar.gz release archive and execute installer.sh. Wait for the installer to finish and then launch MI-Brain using MI-Brain.sh
+* Linux: In a terminal, extract the .tar.gz release archive and launch MI-Brain using MI-Brain.sh
 * macOS: Open the .dmg file and drag the MI-Brain icon in the Application folder
 
 ## How to uninstall?
